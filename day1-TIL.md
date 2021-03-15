@@ -172,3 +172,16 @@ app.post("/city", (req, res) => {
   });
 });
 ```
+
+바로 클라이언트측에서 데이터를 받아와 콘솔창에 찍어보았다.
+
+![image](https://user-images.githubusercontent.com/71004200/111150713-c8e45b80-85d1-11eb-93b6-3998228b5e53.png)
+
+
+정상적으로 찍혔다 ㅠ
+
+---
+
+내일 할 것:
+1. querySelector 어떻게 구현할것인지 생각하기
+2. 대강의 html 구조 만들어두기
