@@ -180,6 +180,12 @@ app.post("/city", (req, res) => {
 
 정상적으로 찍혔다 ㅠ
 
+낮에 본 console.table()이 궁금해서 한번 찍어봤다...!!
+
+![image](https://user-images.githubusercontent.com/71004200/111152522-2aa5c500-85d4-11eb-8230-3aedfd9f6196.png)
+
+깔끔해서 보기 좋았다 ㅎㅎ
+
 ---
 
 내일 할 것:
